@@ -4,7 +4,7 @@ our $VERSION = '2.4002';
 use strict;
 use warnings;
 
-use Params::Util ();
+use Params::SomeUtil ();
 
 use Moose::Role;
 
@@ -18,7 +18,7 @@ sub _inline_check_arguments {
     my $self = shift;
 
     return (
-        'if (!Params::Util::_CODELIKE($_[0])) {',
+        'if (!Params::SomeUtil::_CODELIKE($_[0])) {',
             $self->_inline_throw_exception( InvalidArgumentToMethod =>
                                             'argument                => $_[0],'.
                                             'method_name             => "first_index",'.

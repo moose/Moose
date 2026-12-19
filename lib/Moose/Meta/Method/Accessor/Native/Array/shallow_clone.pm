@@ -4,7 +4,7 @@ our $VERSION = '2.4002';
 use strict;
 use warnings;
 
-use Params::Util ();
+use Params::SomeUtil ();
 
 use Moose::Role;
 
