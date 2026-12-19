@@ -351,7 +351,7 @@ sub _load_user_class {
     );
 }
 
-# XXX - this should be added to Params::Util
+# XXX - this should be added to Params::SomeUtil
 sub _STRINGLIKE0 ($) {
     return 0 if !defined $_[0];
     return 1 if !ref $_[0];

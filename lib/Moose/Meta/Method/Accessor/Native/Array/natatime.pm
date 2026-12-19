@@ -4,7 +4,7 @@ our $VERSION = '2.4002';
 use strict;
 use warnings;
 
-use Params::Util ();
+use Params::SomeUtil ();
 
 use Moose::Role;
 
@@ -27,7 +27,7 @@ sub _inline_check_arguments {
                                             'argument_noun           => "n value"',
             ) . ';',
         '}',
-        'if (@_ == 2 && !Params::Util::_CODELIKE($_[1])) {',
+        'if (@_ == 2 && !Params::SomeUtil::_CODELIKE($_[1])) {',
             $self->_inline_throw_exception( InvalidArgumentToMethod =>
                                             'argument                => $_[1],'.
                                             'method_name             => "natatime",'.

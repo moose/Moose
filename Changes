@@ -3,6 +3,11 @@ for, noteworthy changes.
 
 {{$NEXT}}
 
+  [OTHER]
+
+  - switched from Params::Util to Params::SomeUtil, a maintained fork that
+    is already pulled in by Sub::Exporter and Data::OptList.
+
 2.4001   2026-10-01
 
   [TESTS]

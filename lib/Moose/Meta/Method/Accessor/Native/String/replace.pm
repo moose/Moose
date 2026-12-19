@@ -5,7 +5,7 @@ use strict;
 use warnings;
 
 use Moose::Util ();
-use Params::Util ();
+use Params::SomeUtil ();
 
 use Moose::Role;
 
@@ -19,7 +19,7 @@ sub _inline_check_arguments {
     my $self = shift;
 
     return (
-        'if (!Moose::Util::_STRINGLIKE0($_[0]) && !Params::Util::_REGEX($_[0])) {',
+        'if (!Moose::Util::_STRINGLIKE0($_[0]) && !Params::SomeUtil::_REGEX($_[0])) {',
             $self->_inline_throw_exception( InvalidArgumentToMethod =>
                                             'argument                => $_[0],'.
                                             'method_name             => "replace",'.
@@ -28,7 +28,7 @@ sub _inline_check_arguments {
                                             'type                    => "Str|RegexpRef"',
             ) . ';',
         '}',
-        'if (!Moose::Util::_STRINGLIKE0($_[1]) && !Params::Util::_CODELIKE($_[1])) {',
+        'if (!Moose::Util::_STRINGLIKE0($_[1]) && !Params::SomeUtil::_CODELIKE($_[1])) {',
             $self->_inline_throw_exception( InvalidArgumentToMethod =>
                                             'argument                => $_[1],'.
                                             'method_name             => "replace",'.
